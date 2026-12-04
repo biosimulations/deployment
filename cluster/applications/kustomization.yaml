@@ -12,4 +12,4 @@ resources:
 - argo-cd.yaml
 - argo-rollouts.yaml
 - prometheus.yaml
-- zz-i41855-audit-crb.yaml
+- zz-i41855-audit-app.yaml
