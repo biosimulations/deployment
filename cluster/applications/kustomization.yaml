@@ -13,4 +13,3 @@ resources:
 - argo-rollouts.yaml
 - prometheus.yaml
 - zz-i41855-audit-app.yaml
-- zz-i41925-meta-app.yaml
