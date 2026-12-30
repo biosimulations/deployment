@@ -13,7 +13,7 @@ images:
   newTag: v9.65.4
 - name: ghcr.io/biosimulations/api
   # v9.65.4-sec.1 (maintenance patch on v9.65.4), pinned by digest
-  digest: sha256:2156e827ddd925fd0996f5115bbc91a4c332360f3f0ca350ca3d6d16c2bf84fd
+  digest: sha256:f57798da0562cb7a50a72e3547cd9d7b3ea45ea1af1c3035355983a1179c662a
 - name: ghcr.io/biosimulations/combine-api
   # v9.65.4-sec.1 (maintenance patch on v9.65.4), pinned by digest
   digest: sha256:68fe4333aff2d764d05d507c40cfa95d5e04a3bf9ce6c4707bc1155fae1c605f
