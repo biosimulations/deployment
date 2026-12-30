@@ -5,6 +5,9 @@ metadata:
   labels:
     name: combine-ingress
   annotations:
+    # Temporary maintenance pause (2026-12-30): archive file retrieval disabled. Remove when re-enabled.
+    nginx.ingress.kubernetes.io/configuration-snippet: |
+      if ($uri ~* "^/combine/file") { return 503; }
     kubernetes.io/ingress.class: nginx
     cert-manager.io/cluster-issuer: letsencrypt-prod
     nginx.ingress.kubernetes.io/proxy-body-size: "1100m"
