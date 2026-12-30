@@ -12,12 +12,14 @@ images:
 - name: ghcr.io/biosimulations/account-api
   newTag: v9.65.4
 - name: ghcr.io/biosimulations/api
-  newTag: v9.65.4
+  # v9.65.4-sec.1 (maintenance patch on v9.65.4), pinned by digest
+  digest: sha256:2156e827ddd925fd0996f5115bbc91a4c332360f3f0ca350ca3d6d16c2bf84fd
 - name: ghcr.io/biosimulations/combine-api
   # v9.65.4-sec.1 (maintenance patch on v9.65.4), pinned by digest
   digest: sha256:68fe4333aff2d764d05d507c40cfa95d5e04a3bf9ce6c4707bc1155fae1c605f
 - name: ghcr.io/biosimulations/dispatch-service
-  newTag: v9.65.4
+  # v9.65.4-sec.1 (maintenance patch on v9.65.4), pinned by digest
+  digest: sha256:06b986ef2471121b6fbdd326740beb7eaa87fc83f4079d836ddd334ad34db346
 - name: ghcr.io/biosimulations/mail-service
   newTag: v9.65.4
 - name: ghcr.io/biosimulations/simdata-api
